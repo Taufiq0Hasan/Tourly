@@ -1,0 +1,157 @@
+.booknow-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+}
+
+.booknow-form {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    width: 100%;
+    max-width: 400px;
+    animation: fadeInUp 0.8s cubic-bezier(.39,.575,.565,1) both;
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.booknow-form h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #4f46e5;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 1.3rem;
+}
+
+.input-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6366f1;
+    font-size: 1.1rem;
+    pointer-events: none;
+    transition: color 0.3s;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 2.7rem;
+    border: 1.5px solid #e0e7ff;
+    border-radius: 0.8rem;
+    background: #f1f5f9;
+    font-size: 1rem;
+    color: #22223b;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.input-group input:focus {
+    border: 1.5px solid #6366f1;
+    box-shadow: 0 0 0 2px #a5b4fc33;
+}
+
+.input-group input:hover {
+    background: #e0e7ff;
+}
+
+.booknow-btn {
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 0.8rem;
+    background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    box-shadow: 0 4px 14px 0 #6366f133;
+}
+
+.booknow-btn:hover {
+    background: linear-gradient(90deg, #818cf8 0%, #6366f1 100%);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 24px 0 #6366f144;
+}
+
+.booklist-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+    padding: 2rem 0;
+}
+
+.booklist-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #4f46e5;
+    margin-bottom: 2rem;
+}
+
+.book-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 4px 16px 0 rgba(31, 38, 135, 0.10);
+    padding: 1.5rem 2rem;
+    margin-bottom: 1.2rem;
+    width: 100%;
+    max-width: 600px;
+}
+
+.book-info {
+    flex: 1;
+    color: #22223b;
+}
+
+.book-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.book-action-btn {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 0.7rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.book-action-btn.update {
+    background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+    color: #fff;
+}
+
+.book-action-btn.delete {
+    background: #ef4444;
+    color: #fff;
+}
+
+.book-action-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
